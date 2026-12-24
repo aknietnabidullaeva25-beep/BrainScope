@@ -50,6 +50,26 @@ Percentile thresholding demonstrated better average agreement with reference mas
 - Comparative contour visualization
 - Quantitative performance evaluation
 
+## Project Visualizations
+
+### Figure 1. FLAIR MRI and Reference Mask
+
+![MRI Reference Overlay](mri_reference_overlay.png)
+
+Original FLAIR MRI, reference segmentation mask, and reference mask overlay.
+
+### Figure 2. Segmentation Method Comparison
+
+![Segmentation Comparison](segmentation_comparison.png)
+
+Comparison of the reference mask, percentile thresholding, and Otsu thresholding.
+
+### Figure 3. Interactive BrainScope Interface
+
+![BrainScope Interface](brainscope_interface.png)
+
+Interactive MRI analysis with patient and slice selection, segmentation method selection, contour comparison, and quantitative evaluation using Dice and IoU metrics.
+
 ## Technologies
 
 - Python
